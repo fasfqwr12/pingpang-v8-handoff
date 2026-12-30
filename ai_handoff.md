@@ -26,7 +26,7 @@
 3. `reviews.json`：原始逐镜复核数据和 reviewKey。
 4. `review_report.md`：可读报告。
 5. `phone/index.html`：67 镜离线图库（内置缩略图，可点开原图、逐镜 TXT、复制建议视频词）。`phone/manifest.json` 是同一快照的完整数据。
-6. `full_manifest.json`：全项目包数据（含 124 张候选与 258 条任务记录）；对应的全项目 ZIP 在 `downloads/pingpang_v8_full.zip`。
+6. `full_manifest.json`：全项目包数据（含 124 张候选与 258 条任务记录）；对应的[全项目 ZIP](https://github.com/fasfqwr12/pingpang-v8-handoff/releases/download/share-2026-12-30/pingpang_v8_full.zip)在 GitHub Release 附件中。
 
 ## 请求其他 AI 遵守
 - 不要把“可用”当作成片通过，也不要自动替换用户已选帧；新建议单独列候选，标出镜号和依据。

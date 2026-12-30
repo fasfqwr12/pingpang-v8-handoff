@@ -9,4 +9,8 @@
 - 规则：`rules.md`
 - 自包含快照：`review_snapshot.html`
 
-本快照不含 API key、数据库或工作台写入接口。当前选帧未被试修替换。完整 ZIP 未放入本仓库。
+完整 ZIP（超过普通 git 单文件限制）在 [Release](https://github.com/fasfqwr12/pingpang-v8-handoff/releases/tag/share-2026-12-30)：
+- [全项目包](https://github.com/fasfqwr12/pingpang-v8-handoff/releases/download/share-2026-12-30/pingpang_v8_full.zip)（401,248,876 字节）
+- [手机分镜包](https://github.com/fasfqwr12/pingpang-v8-handoff/releases/download/share-2026-12-30/pingpang_v8_phone.zip)（161,187,376 字节）
+
+本快照不含 API key、数据库或工作台写入接口。当前选帧未被试修替换。
