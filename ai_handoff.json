@@ -1,0 +1,48 @@
+{
+ "project": "乒乓落晚风",
+ "updated": "2026-12-30",
+ "focus_episode": "ep:pingpang_v8_01",
+ "counts": {
+  "shots": 67,
+  "slots": 70,
+  "有条件": 34,
+  "可用": 18,
+  "待修": 15
+ },
+ "hold_shots": [
+  "K07",
+  "K13",
+  "K18",
+  "K20",
+  "K24",
+  "K27",
+  "K29",
+  "K32",
+  "K41",
+  "K53",
+  "K54",
+  "K57",
+  "K59",
+  "K63",
+  "K66"
+ ],
+ "files": {
+  "phone_index": "phone/index.html",
+  "shot_index": "shot_index.json",
+  "reviews": "reviews.json",
+  "rules": "rules.md",
+  "full_manifest": "full_manifest.json",
+  "phone_zip": "downloads/pingpang_v8_phone.zip",
+  "full_zip": "downloads/pingpang_v8_full.zip"
+ },
+ "trial_candidates": {
+  "K53": "勺内只剩一块肉、空勺底可见；仍为抬勺将敲未敲。",
+  "K41": "两腕银表已去掉，纸、椅脚和地砖保持；原首张试修因上游 ReadTimeout 未产出。",
+  "K07": "男左女右已修正、青柠袋在两人中间；起身幅度仍偏小。"
+ },
+ "notes": [
+  "本分享只读；不包含 API key、数据库或工作台写入接口。",
+  "已选帧未被修改；所有试修均为候选。",
+  "全项目没有音频；第二集只有剧本。"
+ ]
+}
